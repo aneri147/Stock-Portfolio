@@ -1,0 +1,12 @@
+/* src/components/Navbar.css */
+.bg-primary {
+    background-color: #2a4d69 !important;
+  }
+
+  .nav-link.active,
+  .nav-link:hover {
+    border: 2px solid white;
+    border-radius: 5px; 
+  }
+  
+ 

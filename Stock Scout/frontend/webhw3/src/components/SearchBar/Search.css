@@ -1,0 +1,121 @@
+/* src/components/Search.css */
+.search-container {
+    width: 100%;
+  }
+  
+  .search-inner-container {
+    width: 100%;
+    max-width: 500px;
+  }
+  
+  .search-input {
+    padding: 0.5rem 2.5rem;
+    border-radius: 20px;
+    border: 2px solid #007bff; 
+    box-shadow: none;
+    outline: none;
+  }
+  
+  .search-icon,
+  .close-icon {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #007bff;
+  }
+  
+  .search-icon {
+    left: 1rem;
+  }
+  
+  .close-icon {
+    right: 1rem;
+  }
+
+  /* src/components/Search.css */
+.input-group {
+    border-radius: 20px; 
+    overflow: hidden; 
+  }
+  
+  .input-group .form-control {
+    border-right: none; 
+  }
+  
+  .input-group .btn {
+    border-left: none; 
+  }
+  
+  
+  
+.spinner-container {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  padding-left: 1rem;
+  z-index: 10;
+}
+
+.search-field.loading {
+  padding-left: 2.5rem; 
+}
+
+
+.spinner-container {
+  position: absolute;
+  top: 100%;
+  width: 100%;
+  background: white;
+  text-align: center;
+  padding: 10px;
+  border-radius: 0 0 0.25rem 0.25rem;
+}
+
+/* Ensure the spinner does not exceed the list group area */
+.suggestions-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  border-radius: 0 0 0.25rem 0.25rem;
+  border-top: none;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+
+.search-bar-container {
+  position: relative;
+}
+
+.search-input {
+  border-radius: 25px;
+  border: 1px solid #ced4da;
+  padding-right: 84px; /* Make room for buttons */
+}
+
+.suggestions-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  border-radius: 0 0 0.25rem 0.25rem;
+  border-top: none;
+}
+
+.search-bar-form .btn {
+  border-radius: 0 25px 25px 0;
+  border: 1px solid #ced4da;
+}
+
+/* Style for the spinner if loading is true */
+.spinner-border {
+  width: 1rem;
+  height: 1rem;
+  margin-right: 0.5rem;
+}
+
+/* Additional styles to adjust padding and alignment as needed */
